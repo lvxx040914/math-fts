@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "math-fts"
+version = "1.0.0"
+description = "Zero-dependency pure-Python LaTeX AST structural formula search engine powered by SQLite FTS5."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["latex", "math-search", "ast", "fts5", "sqlite", "symbolic", "mir"]
+
+[project.scripts]
+math-fts = "math_fts.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
